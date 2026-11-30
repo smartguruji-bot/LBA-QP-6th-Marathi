@@ -37,8 +37,7 @@ body{margin:0;padding:0;background:#f1f5f9;color:#1e293b}
 #sg6MarLba26Root .sg6m26-catBtn.sg6m26-catOn{background:#0f766e!important;color:#fff!important;border-color:#0f766e}
 #sg6MarLba26Root .sg6m26-selectall{padding:7px 13px;border:0;border-radius:9px;background:#334155!important;color:#fff!important;font:700 .92rem inherit;cursor:pointer}
 #sg6MarLba26Root .sg6m26-lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-#sg6MarLba26Root .sg6m26-lesson{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;background:#f8fafc!important;border:1px solid #cbd5e1;border-radius:10px;cursor:pointer;font-size:.98rem!important;font-weight:700!important;line-height:1.4;color:#0f172a!important;opacity:1!important;visibility:visible!important}
-#sg6MarLba26Root .sg6m26-lesson span{color:#0f172a!important;display:inline!important;visibility:visible!important}
+#sg6MarLba26Root .sg6m26-lesson{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;background:#f8fafc!important;border:1px solid #cbd5e1;border-radius:10px;cursor:pointer;font-size:.98rem!important;font-weight:700!important;line-height:1.4;color:#0f172a!important}
 #sg6MarLba26Root .sg6m26-lesson:hover{background:#f0fdfa!important;border-color:#5eead4}
 #sg6MarLba26Root .sg6m26-lesson input{width:18px;height:18px;margin-top:3px;accent-color:#0f766e;flex-shrink:0}
 #sg6MarLba26Root .sg6m26-badge{display:inline-block!important;padding:1px 6px;border-radius:5px;font-size:.75rem!important;font-weight:800!important;margin-right:4px}
@@ -59,33 +58,42 @@ body{margin:0;padding:0;background:#f1f5f9;color:#1e293b}
 #sg6MarLba26Root .sg6m26-previewBar{max-width:210mm;margin:0 auto 14px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
 #sg6MarLba26Root .sg6m26-miniTab{padding:7px 16px;border:2px solid #94a3b8;border-radius:50px;background:#fff;color:#1e293b!important;font:700 .95rem inherit;cursor:pointer}
 #sg6MarLba26Root .sg6m26-miniTab.sg6m26-active{background:#0f766e!important;color:#fff!important;border-color:#0f766e}
-#sg6MarLba26Root .sg6m26-sheet{width:210mm;min-height:297mm;margin:0 auto;padding:13mm 14mm 20mm;background:#fff;color:#000!important;box-shadow:0 10px 30px rgba(0,0,0,.15);font-size:15.5px;line-height:1.65;position:relative;border:2.5px solid #000;outline:1px solid #000;outline-offset:-6px}
-#sg6MarLba26Root .sg6m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:9px;margin-bottom:14px}
-#sg6MarLba26Root .sg6m26-school{font-size:21px;font-weight:800;margin:0;color:#000!important}
-#sg6MarLba26Root .sg6m26-test{font-size:17px;font-weight:800;margin:3px 0 4px;color:#000!important}
+
+/* SCREEN PREVIEW A4 SHEET */
+#sg6MarLba26Root .sg6m26-sheet{width:210mm;max-width:100%;min-height:297mm;margin:0 auto;padding:12mm 13mm 18mm;background:#fff;color:#000!important;box-shadow:0 10px 30px rgba(0,0,0,.15);font-size:15px;line-height:1.6;position:relative;border:2px solid #000;outline:1px solid #000;outline-offset:-5px;overflow-wrap:break-word;word-wrap:break-word}
+#sg6MarLba26Root .sg6m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:12px}
+#sg6MarLba26Root .sg6m26-school{font-size:20px;font-weight:800;margin:0;color:#000!important}
+#sg6MarLba26Root .sg6m26-test{font-size:16.5px;font-weight:800;margin:3px 0 4px;color:#000!important}
 #sg6MarLba26Root .sg6m26-lessonInfo{font-size:13.5px;font-weight:700;color:#1e293b;margin:0 0 5px}
 #sg6MarLba26Root .sg6m26-modeBadge{display:inline-block;padding:2px 10px;border:1px solid #000;border-radius:4px;font-size:12.5px;font-weight:800;margin-bottom:5px}
-#sg6MarLba26Root .sg6m26-meta{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:14px;font-weight:800;flex-wrap:wrap;padding:0 4px}
-#sg6MarLba26Root .sg6m26-studentRow{display:flex;justify-content:space-between;gap:10px;margin-top:8px;padding-top:7px;border-top:1px dashed #555;font-size:13.5px;font-weight:700;flex-wrap:wrap}
-#sg6MarLba26Root .sg6m26-sec{margin-bottom:13px}
-#sg6MarLba26Root .sg6m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;font-weight:800;margin:13px 0 7px;padding-bottom:3px;border-bottom:1px solid #94a3b8}
-#sg6MarLba26Root .sg6m26-qmarks{font-size:13.5px;font-weight:800;white-space:nowrap;margin-left:10px}
-#sg6MarLba26Root .sg6m26-qblock{margin:7px 0 11px;break-inside:avoid}
-#sg6MarLba26Root .sg6m26-q{margin:5px 0 4px 10px;font-weight:700}
-#sg6MarLba26Root .sg6m26-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 10px;margin:4px 0 6px 24px;font-size:14px;font-weight:600;align-items:start}
-#sg6MarLba26Root .sg6m26-ansLine{display:flex;align-items:flex-end;gap:8px;margin:6px 0 11px 24px;font-size:13.5px;font-weight:700;color:#222}
-#sg6MarLba26Root .sg6m26-line{flex:1;height:24px;border-bottom:1.2px dotted #444}
-#sg6MarLba26Root .sg6m26-box{width:94%;height:88px;margin:6px 0 12px 24px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#e2e8f0 27px,#e2e8f0 28px)}
-#sg6MarLba26Root .sg6m26-medbox{height:122px}
-#sg6MarLba26Root .sg6m26-longbox{height:154px}
-#sg6MarLba26Root .sg6m26-qpOnly .sg6m26-qblock{margin:6px 0 8px}
-#sg6MarLba26Root .sg6m26-keySheet{display:none;margin-top:24px;border-top:3px dashed #94a3b8;padding-top:16px}
-#sg6MarLba26Root .sg6m26-keyTitle{text-align:center;text-decoration:underline;font-size:18px;font-weight:800;margin:0 0 12px}
-#sg6MarLba26Root .sg6m26-keyAns{margin:4px 0 4px 18px;color:#b91c1c;font-weight:700;font-size:14.5px}
-#sg6MarLba26Root .sg6m26-watermark{position:absolute;right:14px;bottom:9px;font-size:10.5px;color:rgba(0,0,0,.42)!important;font-style:italic;font-weight:800;letter-spacing:.4px;pointer-events:none}
+#sg6MarLba26Root .sg6m26-meta{display:flex;justify-content:space-between;gap:8px;margin-top:6px;font-size:13.5px;font-weight:800;flex-wrap:wrap}
+#sg6MarLba26Root .sg6m26-studentRow{display:flex;align-items:flex-end;gap:12px;margin-top:8px;padding-top:7px;border-top:1px dashed #555;font-size:13px;font-weight:700;width:100%}
+#sg6MarLba26Root .sg6m26-stItem{display:flex;align-items:flex-end;gap:5px;white-space:nowrap}
+#sg6MarLba26Root .sg6m26-stName{flex:2;min-width:0}
+#sg6MarLba26Root .sg6m26-stRoll{flex:0.8;min-width:0}
+#sg6MarLba26Root .sg6m26-stDate{flex:0.9;min-width:0}
+#sg6MarLba26Root .sg6m26-fillLine{flex:1;min-width:30px;height:18px;border-bottom:1.2px solid #333}
+#sg6MarLba26Root .sg6m26-sec{margin-bottom:12px;width:100%}
+#sg6MarLba26Root .sg6m26-qhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:15.5px;font-weight:800;margin:12px 0 6px;padding-bottom:3px;border-bottom:1px solid #94a3b8}
+#sg6MarLba26Root .sg6m26-qhead span:first-child{min-width:0;flex:1}
+#sg6MarLba26Root .sg6m26-qmarks{font-size:13px;font-weight:800;white-space:nowrap;flex-shrink:0}
+#sg6MarLba26Root .sg6m26-qblock{margin:6px 0 10px;break-inside:avoid;width:100%}
+#sg6MarLba26Root .sg6m26-q{margin:4px 0 4px 8px;font-weight:700}
+#sg6MarLba26Root .sg6m26-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;margin:4px 0 6px 20px;font-size:14px;font-weight:600;align-items:start}
+#sg6MarLba26Root .sg6m26-options div{min-width:0;overflow-wrap:break-word}
+#sg6MarLba26Root .sg6m26-ansLine{display:flex;align-items:flex-end;gap:8px;margin:5px 0 10px 20px;font-size:13.5px;font-weight:700;color:#222}
+#sg6MarLba26Root .sg6m26-line{flex:1;height:22px;border-bottom:1.2px dotted #444}
+#sg6MarLba26Root .sg6m26-box{width:auto;height:84px;margin:5px 0 10px 20px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 26px,#e2e8f0 26px,#e2e8f0 27px)}
+#sg6MarLba26Root .sg6m26-medbox{height:116px}
+#sg6MarLba26Root .sg6m26-longbox{height:148px}
+#sg6MarLba26Root .sg6m26-qpOnly .sg6m26-qblock{margin:5px 0 7px}
+#sg6MarLba26Root .sg6m26-keySheet{display:none;margin-top:22px;border-top:3px dashed #94a3b8;padding-top:14px}
+#sg6MarLba26Root .sg6m26-keyTitle{text-align:center;text-decoration:underline;font-size:18px;font-weight:800;margin:0 0 10px}
+#sg6MarLba26Root .sg6m26-keyAns{margin:4px 0 4px 16px;color:#b91c1c;font-weight:700;font-size:14px}
+#sg6MarLba26Root .sg6m26-watermark{position:absolute;right:12px;bottom:8px;font-size:10.5px;color:rgba(0,0,0,.42)!important;font-style:italic;font-weight:800;letter-spacing:.4px;pointer-events:none}
 @media(max-width:900px){#sg6MarLba26Root .sg6m26-actions{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){#sg6MarLba26Root .sg6m26-grid,#sg6MarLba26Root .sg6m26-modeTabs,#sg6MarLba26Root .sg6m26-lessons{grid-template-columns:1fr}#sg6MarLba26Root .sg6m26-full{grid-column:auto}}
-@media(max-width:600px){#sg6MarLba26Root .sg6m26-work{padding:16px}#sg6MarLba26Root .sg6m26-actions{grid-template-columns:1fr;padding:14px}#sg6MarLba26Root .sg6m26-sheet{width:100%;min-height:auto;padding:12px;font-size:14px}#sg6MarLba26Root .sg6m26-options{grid-template-columns:1fr 1fr;margin-left:12px}#sg6MarLba26Root .sg6m26-ansLine,#sg6MarLba26Root .sg6m26-box{margin-left:8px;width:96%}}
+@media(max-width:600px){#sg6MarLba26Root .sg6m26-work{padding:16px}#sg6MarLba26Root .sg6m26-actions{grid-template-columns:1fr;padding:14px}#sg6MarLba26Root .sg6m26-sheet{width:100%;min-height:auto;padding:12px;font-size:14px}#sg6MarLba26Root .sg6m26-studentRow{flex-wrap:wrap}#sg6MarLba26Root .sg6m26-options{grid-template-columns:1fr;margin-left:10px}#sg6MarLba26Root .sg6m26-ansLine,#sg6MarLba26Root .sg6m26-box{margin-left:8px}}
 </style>
 </head>
 <body>
@@ -99,7 +107,7 @@ body{margin:0;padding:0;background:#f1f5f9;color:#1e293b}
     <span class="sg6m26-tag">📘 LBA 2026-27</span>
     <span class="sg6m26-tag">🎯 10 / 15 / 20 गुण</span>
     <span class="sg6m26-tag">📚 सर्व 22 पाठ व कविता</span>
-    <span class="sg6m26-tag">📄 QP &amp; Q-Cum-Answer PDF</span>
+    <span class="sg6m26-tag">📄 Perfect A4 Border PDF</span>
   </div>
 </header>
 
@@ -417,7 +425,6 @@ var DB={
   bp20:{mcq:0,fill:3,gram:4,m1:3,m2:3,m3:0,m4:1},
   mcq:[],
   fill:[
-    ["'जात कोणती पुसू नका' या कवितेचे कवी ________ हे आहेत.","वसंत बापट / कवी (पाठ्यपुस्तकानुसार)"],
     ["कवितेमध्ये डाव्या आणि उजव्या ________ मध्ये भेद मानू नका असे सांगितले आहे.","हातांमध्ये"],
     ["आम्ही सर्वजण ________ मातेचे सुपुत्र आहोत.","भारत"],
     ["'पुसणे' या शब्दाचा अर्थ ________ असा होतो.","विचारणे"]
@@ -540,7 +547,7 @@ var DB={
   fill:[],
   gram:[
     ["अर्थानुसार जोड्या जुळवा : (1) मसीचे  (2) चतुर","(1) शाईचे  (2) हुशार"],
-    ["लेखनदृष्ट्या अचूक शब्द ओळखा : (1) पेंन्सिल / पेन्सिल / पेनसील  (2) अभ्यास / आभ्यास / अब्भ्यास","(1) पेन्सिल  (2) अभ्यास"],
+    ["लेखनदृष्ट्या अचूक शब्द ओळखा : (1) पेंन्सिल / पेन्सिल  (2) अभ्यास / आभ्यास","(1) पेन्सिल  (2) अभ्यास"],
     ["लेखनदृष्ट्या अचूक शब्द ओळखा : (1) दीपावली / डिपावली  (2) शुद्धलेखन / शुध्दलेखन","(1) दीपावली  (2) शुद्धलेखन"],
     ["शब्दार्थ लिहा : (1) बाळबोध  (2) वोतले","(1) साधे व स्पष्ट  (2) ओतले"]
   ],
@@ -1102,7 +1109,11 @@ function render(){
   h+='<div class="sg6m26-modeBadge">'+(isAns?"प्रश्न-कम-उत्तरपत्रिका (Question Cum Answer Sheet)":"प्रश्नपत्रिका (Question Paper)")+'</div>';
   h+='<div class="sg6m26-meta"><span>इयत्ता: 6 वी</span><span>विषय: मराठी (प्रथम भाषा)</span><span>एकूण गुण: '+d.marks+'</span><span>वेळ: '+d.time+' मिनिटे</span></div>';
   if(isAns){
-    h+='<div class="sg6m26-studentRow"><span>विद्यार्थ्याचे नाव: ____________________________________</span><span>हजेरी क्र.: ______</span><span>दिनांक: ___/___/20__</span></div>';
+    h+='<div class="sg6m26-studentRow">'
+      +'<span class="sg6m26-stItem sg6m26-stName">विद्यार्थ्याचे नाव:<span class="sg6m26-fillLine"></span></span>'
+      +'<span class="sg6m26-stItem sg6m26-stRoll">हजेरी क्र.:<span class="sg6m26-fillLine"></span></span>'
+      +'<span class="sg6m26-stItem sg6m26-stDate">दिनांक:<span class="sg6m26-fillLine"></span></span>'
+      +'</div>';
   }
   h+='</div>';
 
@@ -1217,18 +1228,56 @@ btnPrev.addEventListener("click",function(){
   if(!current) return;
   try{previewArea.scrollIntoView({behavior:"smooth",block:"start"});}catch(e){previewArea.scrollIntoView();}
 });
+
+/* CLEAN A4 PRINT WITH FIXED BORDER ON EVERY PAGE & ZERO RIGHT OVERFLOW */
 btnPrint.addEventListener("click",function(){
   if(!current){alert("प्रथम पेपर तयार करा.");return;}
   var clone=paper.cloneNode(true);
   var ks=clone.querySelector("#sg6m26KeySheet");
   if(ks){ks.remove();}
-  var pCss="@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap');@page{size:A4 portrait;margin:9mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}html,body{margin:0;padding:0;background:#fff;color:#000;font-family:'Mukta','Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:14.5px;line-height:1.58}.sg6m26-sheet{width:100%;min-height:270mm;padding:10mm 11mm 16mm;background:#fff;position:relative;border:2px solid #000;outline:1px solid #000;outline-offset:-5px}.sg6m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:12px}.sg6m26-school{font-size:19.5px;font-weight:800;margin:0}.sg6m26-test{font-size:16px;font-weight:800;margin:2px 0 3px}.sg6m26-lessonInfo{font-size:12.5px;font-weight:700;color:#1e293b;margin:0 0 4px}.sg6m26-modeBadge{display:inline-block;padding:1px 9px;border:1px solid #000;border-radius:4px;font-size:12px;font-weight:800;margin-bottom:4px}.sg6m26-meta{display:flex;justify-content:space-between;gap:8px;margin-top:5px;font-size:13px;font-weight:800;flex-wrap:wrap}.sg6m26-studentRow{display:flex;justify-content:space-between;gap:8px;margin-top:7px;padding-top:6px;border-top:1px dashed #555;font-size:12.5px;font-weight:700;flex-wrap:wrap}.sg6m26-sec{margin-bottom:10px}.sg6m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;font-weight:800;margin:11px 0 6px;padding-bottom:2px;border-bottom:1px solid #94a3b8}.sg6m26-qmarks{font-size:12.8px;font-weight:800;white-space:nowrap;margin-left:8px}.sg6m26-qblock{margin:6px 0 9px;break-inside:avoid}.sg6m26-q{margin:4px 0 3px 8px;font-weight:700}.sg6m26-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 8px;margin:3px 0 5px 20px;font-size:13.2px;font-weight:600}.sg6m26-ansLine{display:flex;align-items:flex-end;gap:7px;margin:5px 0 10px 20px;font-size:13px;font-weight:700}.sg6m26-line{flex:1;height:22px;border-bottom:1.2px dotted #444}.sg6m26-box{width:94%;height:82px;margin:5px 0 10px 20px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 25px,#e2e8f0 25px,#e2e8f0 26px)}.sg6m26-medbox{height:114px}.sg6m26-longbox{height:146px}.sg6m26-watermark{position:fixed;right:12mm;bottom:7mm;font-size:9.5px;color:rgba(0,0,0,.44);font-style:italic;font-weight:800;letter-spacing:.4px}";
+  var wm=clone.querySelector(".sg6m26-watermark");
+  if(wm){wm.remove();}
+
+  var pCss=""
+    +"@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap');"
+    +"@page{size:A4 portrait;margin:10mm;}"
+    +"*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}"
+    +"html,body{margin:0;padding:0;width:100%;max-width:100%;background:#fff;color:#000;font-family:'Mukta','Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:14px;line-height:1.55;overflow-wrap:break-word;word-wrap:break-word;}"
+    +".sg6m26-printFrame{position:fixed;top:0;left:0;right:0;bottom:0;border:2px solid #000;outline:1px solid #000;outline-offset:-4px;pointer-events:none;z-index:999;}"
+    +".sg6m26-printWatermark{position:fixed;right:4mm;bottom:2.5mm;font-size:9.5px;color:rgba(0,0,0,.45);font-style:italic;font-weight:800;letter-spacing:.4px;z-index:1000;}"
+    +".sg6m26-sheet{width:100%;max-width:100%;margin:0;padding:6mm 7mm 10mm;background:#fff;border:none!important;outline:none!important;box-shadow:none!important;}"
+    +".sg6m26-header{text-align:center;border-bottom:1.8px solid #000;padding-bottom:7px;margin-bottom:10px;width:100%;}"
+    +".sg6m26-school{font-size:19px;font-weight:800;margin:0;}"
+    +".sg6m26-test{font-size:15.5px;font-weight:800;margin:2px 0 3px;}"
+    +".sg6m26-lessonInfo{font-size:12.5px;font-weight:700;color:#1e293b;margin:0 0 4px;}"
+    +".sg6m26-modeBadge{display:inline-block;padding:1px 9px;border:1px solid #000;border-radius:4px;font-size:11.5px;font-weight:800;margin-bottom:4px;}"
+    +".sg6m26-meta{display:flex;justify-content:space-between;gap:8px;margin-top:5px;font-size:12.8px;font-weight:800;flex-wrap:wrap;width:100%;}"
+    +".sg6m26-studentRow{display:flex;align-items:flex-end;gap:10px;margin-top:7px;padding-top:6px;border-top:1px dashed #555;font-size:12.2px;font-weight:700;width:100%;}"
+    +".sg6m26-stItem{display:flex;align-items:flex-end;gap:4px;white-space:nowrap;}"
+    +".sg6m26-stName{flex:2.2;min-width:0;}"
+    +".sg6m26-stRoll{flex:0.8;min-width:0;}"
+    +".sg6m26-stDate{flex:0.9;min-width:0;}"
+    +".sg6m26-fillLine{flex:1;min-width:20px;height:16px;border-bottom:1px solid #333;}"
+    +".sg6m26-sec{margin-bottom:9px;width:100%;}"
+    +".sg6m26-qhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14.5px;font-weight:800;margin:10px 0 5px;padding-bottom:2px;border-bottom:1px solid #94a3b8;width:100%;}"
+    +".sg6m26-qhead span:first-child{min-width:0;flex:1;}"
+    +".sg6m26-qmarks{font-size:12.5px;font-weight:800;white-space:nowrap;flex-shrink:0;}"
+    +".sg6m26-qblock{margin:5px 0 8px;break-inside:avoid;page-break-inside:avoid;width:100%;}"
+    +".sg6m26-q{margin:3px 0 3px 6px;font-weight:700;}"
+    +".sg6m26-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 10px;margin:3px 0 5px 16px;font-size:13px;font-weight:600;}"
+    +".sg6m26-options div{min-width:0;overflow-wrap:break-word;}"
+    +".sg6m26-ansLine{display:flex;align-items:flex-end;gap:6px;margin:4px 0 8px 16px;font-size:12.8px;font-weight:700;}"
+    +".sg6m26-line{flex:1;height:20px;border-bottom:1.1px dotted #444;}"
+    +".sg6m26-box{width:auto;height:78px;margin:4px 0 8px 16px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 24px,#e2e8f0 24px,#e2e8f0 25px);}"
+    +".sg6m26-medbox{height:108px;}"
+    +".sg6m26-longbox{height:138px;}";
+
   var fr=document.createElement("iframe");
   fr.style.cssText="position:fixed;right:0;bottom:0;width:0;height:0;border:0";
   document.body.appendChild(fr);
   var doc=fr.contentWindow.document;
   doc.open();
-  doc.write('<!DOCTYPE html><html lang="mr"><head><meta charset="UTF-8"><title>इयत्ता 6 वी मराठी LBA प्रश्नपत्रिका - SmartGuruji</title><style>'+pCss+'</style></head><body>'+clone.outerHTML+'</body></html>');
+  doc.write('<!DOCTYPE html><html lang="mr"><head><meta charset="UTF-8"><title>इयत्ता 6 वी मराठी LBA प्रश्नपत्रिका - SmartGuruji</title><style>'+pCss+'</style></head><body><div class="sg6m26-printFrame"></div><div class="sg6m26-printWatermark">SmartGuruji</div>'+clone.outerHTML+'</body></html>');
   doc.close();
   setTimeout(function(){try{fr.contentWindow.focus();fr.contentWindow.print();}finally{setTimeout(function(){fr.remove();},2000);}},600);
 });
