@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>इयत्ता 6 वी मराठी (प्रथम भाषा) - LBA / FA प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
+<title>इयत्ता 6 वी मराठी (प्रथम भाषा) - LBA / FA 10/15/20 गुण प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -37,7 +37,8 @@ body{margin:0;padding:0;background:#f1f5f9;color:#1e293b}
 #sg6MarLba26Root .sg6m26-catBtn.sg6m26-catOn{background:#0f766e!important;color:#fff!important;border-color:#0f766e}
 #sg6MarLba26Root .sg6m26-selectall{padding:7px 13px;border:0;border-radius:9px;background:#334155!important;color:#fff!important;font:700 .92rem inherit;cursor:pointer}
 #sg6MarLba26Root .sg6m26-lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-#sg6MarLba26Root .sg6m26-lesson{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;background:#f8fafc!important;border:1px solid #cbd5e1;border-radius:10px;cursor:pointer;font-size:.98rem!important;font-weight:700!important;line-height:1.4;color:#0f172a!important}
+#sg6MarLba26Root .sg6m26-lesson{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;background:#f8fafc!important;border:1px solid #cbd5e1;border-radius:10px;cursor:pointer;font-size:.98rem!important;font-weight:700!important;line-height:1.4;color:#0f172a!important;opacity:1!important;visibility:visible!important}
+#sg6MarLba26Root .sg6m26-lesson span{color:#0f172a!important;display:inline!important;visibility:visible!important}
 #sg6MarLba26Root .sg6m26-lesson:hover{background:#f0fdfa!important;border-color:#5eead4}
 #sg6MarLba26Root .sg6m26-lesson input{width:18px;height:18px;margin-top:3px;accent-color:#0f766e;flex-shrink:0}
 #sg6MarLba26Root .sg6m26-badge{display:inline-block!important;padding:1px 6px;border-radius:5px;font-size:.75rem!important;font-weight:800!important;margin-right:4px}
@@ -58,88 +59,33 @@ body{margin:0;padding:0;background:#f1f5f9;color:#1e293b}
 #sg6MarLba26Root .sg6m26-previewBar{max-width:210mm;margin:0 auto 14px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
 #sg6MarLba26Root .sg6m26-miniTab{padding:7px 16px;border:2px solid #94a3b8;border-radius:50px;background:#fff;color:#1e293b!important;font:700 .95rem inherit;cursor:pointer}
 #sg6MarLba26Root .sg6m26-miniTab.sg6m26-active{background:#0f766e!important;color:#fff!important;border-color:#0f766e}
-
-/* PAPER SHEET STYLES (SHARED FOR SCREEN & PRINT) */
-.sg6m26-sheet{width:210mm;min-height:297mm;margin:0 auto;padding:13mm 14mm 20mm;background:#fff;color:#000!important;box-shadow:0 10px 30px rgba(0,0,0,.15);font-family:"Mukta","Noto Sans Devanagari","Nirmala UI",Mangal,sans-serif;font-size:15.5px;line-height:1.65;position:relative;border:2.5px solid #000;outline:1px solid #000;outline-offset:-6px}
-.sg6m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:9px;margin-bottom:14px}
-.sg6m26-school{font-size:21px;font-weight:800;margin:0;color:#000!important}
-.sg6m26-test{font-size:17px;font-weight:800;margin:3px 0 4px;color:#000!important}
-.sg6m26-lessonInfo{font-size:13.5px;font-weight:700;color:#1e293b;margin:0 0 5px}
-.sg6m26-modeBadge{display:inline-block;padding:2px 10px;border:1px solid #000;border-radius:4px;font-size:12.5px;font-weight:800;margin-bottom:5px}
-.sg6m26-meta{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:14px;font-weight:800;flex-wrap:wrap;padding:0 4px}
-.sg6m26-studentRow{display:flex;justify-content:space-between;gap:10px;margin-top:8px;padding-top:7px;border-top:1px dashed #555;font-size:13.5px;font-weight:700;flex-wrap:wrap}
-.sg6m26-sec{margin-bottom:13px}
-.sg6m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;font-weight:800;margin:13px 0 7px;padding-bottom:3px;border-bottom:1px solid #94a3b8}
-.sg6m26-qmarks{font-size:13.5px;font-weight:800;white-space:nowrap;margin-left:10px}
-.sg6m26-qblock{margin:7px 0 11px;break-inside:avoid;page-break-inside:avoid}
-.sg6m26-q{margin:5px 0 4px 10px;font-weight:700}
-.sg6m26-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 10px;margin:4px 0 6px 24px;font-size:14px;font-weight:600;align-items:start}
-.sg6m26-ansLine{display:flex;align-items:flex-end;gap:8px;margin:6px 0 11px 24px;font-size:13.5px;font-weight:700;color:#222}
-.sg6m26-line{flex:1;height:24px;border-bottom:1.2px dotted #444}
-.sg6m26-box{width:94%;height:88px;margin:6px 0 12px 24px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#e2e8f0 27px,#e2e8f0 28px)}
-.sg6m26-medbox{height:122px}
-.sg6m26-longbox{height:154px}
-.sg6m26-qpOnly .sg6m26-qblock{margin:6px 0 8px}
-.sg6m26-keySheet{display:none;margin-top:24px;border-top:3px dashed #94a3b8;padding-top:16px}
-.sg6m26-keyTitle{text-align:center;text-decoration:underline;font-size:18px;font-weight:800;margin:0 0 12px}
-.sg6m26-keyAns{margin:4px 0 4px 18px;color:#b91c1c;font-weight:700;font-size:14.5px}
-.sg6m26-watermark{position:absolute;right:14px;bottom:9px;font-size:10.5px;color:rgba(0,0,0,.42)!important;font-style:italic;font-weight:800;letter-spacing:.4px;pointer-events:none}
-
-/* DEDICATED PRINT HOST (HIDDEN ON SCREEN) */
-#sg6m26PrintOnlyHost{display:none}
-
+#sg6MarLba26Root .sg6m26-sheet{width:210mm;min-height:297mm;margin:0 auto;padding:13mm 14mm 20mm;background:#fff;color:#000!important;box-shadow:0 10px 30px rgba(0,0,0,.15);font-size:15.5px;line-height:1.65;position:relative;border:2.5px solid #000;outline:1px solid #000;outline-offset:-6px}
+#sg6MarLba26Root .sg6m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:9px;margin-bottom:14px}
+#sg6MarLba26Root .sg6m26-school{font-size:21px;font-weight:800;margin:0;color:#000!important}
+#sg6MarLba26Root .sg6m26-test{font-size:17px;font-weight:800;margin:3px 0 4px;color:#000!important}
+#sg6MarLba26Root .sg6m26-lessonInfo{font-size:13.5px;font-weight:700;color:#1e293b;margin:0 0 5px}
+#sg6MarLba26Root .sg6m26-modeBadge{display:inline-block;padding:2px 10px;border:1px solid #000;border-radius:4px;font-size:12.5px;font-weight:800;margin-bottom:5px}
+#sg6MarLba26Root .sg6m26-meta{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:14px;font-weight:800;flex-wrap:wrap;padding:0 4px}
+#sg6MarLba26Root .sg6m26-studentRow{display:flex;justify-content:space-between;gap:10px;margin-top:8px;padding-top:7px;border-top:1px dashed #555;font-size:13.5px;font-weight:700;flex-wrap:wrap}
+#sg6MarLba26Root .sg6m26-sec{margin-bottom:13px}
+#sg6MarLba26Root .sg6m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;font-weight:800;margin:13px 0 7px;padding-bottom:3px;border-bottom:1px solid #94a3b8}
+#sg6MarLba26Root .sg6m26-qmarks{font-size:13.5px;font-weight:800;white-space:nowrap;margin-left:10px}
+#sg6MarLba26Root .sg6m26-qblock{margin:7px 0 11px;break-inside:avoid}
+#sg6MarLba26Root .sg6m26-q{margin:5px 0 4px 10px;font-weight:700}
+#sg6MarLba26Root .sg6m26-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 10px;margin:4px 0 6px 24px;font-size:14px;font-weight:600;align-items:start}
+#sg6MarLba26Root .sg6m26-ansLine{display:flex;align-items:flex-end;gap:8px;margin:6px 0 11px 24px;font-size:13.5px;font-weight:700;color:#222}
+#sg6MarLba26Root .sg6m26-line{flex:1;height:24px;border-bottom:1.2px dotted #444}
+#sg6MarLba26Root .sg6m26-box{width:94%;height:88px;margin:6px 0 12px 24px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#e2e8f0 27px,#e2e8f0 28px)}
+#sg6MarLba26Root .sg6m26-medbox{height:122px}
+#sg6MarLba26Root .sg6m26-longbox{height:154px}
+#sg6MarLba26Root .sg6m26-qpOnly .sg6m26-qblock{margin:6px 0 8px}
+#sg6MarLba26Root .sg6m26-keySheet{display:none;margin-top:24px;border-top:3px dashed #94a3b8;padding-top:16px}
+#sg6MarLba26Root .sg6m26-keyTitle{text-align:center;text-decoration:underline;font-size:18px;font-weight:800;margin:0 0 12px}
+#sg6MarLba26Root .sg6m26-keyAns{margin:4px 0 4px 18px;color:#b91c1c;font-weight:700;font-size:14.5px}
+#sg6MarLba26Root .sg6m26-watermark{position:absolute;right:14px;bottom:9px;font-size:10.5px;color:rgba(0,0,0,.42)!important;font-style:italic;font-weight:800;letter-spacing:.4px;pointer-events:none}
 @media(max-width:900px){#sg6MarLba26Root .sg6m26-actions{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){#sg6MarLba26Root .sg6m26-grid,#sg6MarLba26Root .sg6m26-modeTabs,#sg6MarLba26Root .sg6m26-lessons{grid-template-columns:1fr}#sg6MarLba26Root .sg6m26-full{grid-column:auto}}
-@media(max-width:600px){#sg6MarLba26Root .sg6m26-work{padding:16px}#sg6MarLba26Root .sg6m26-actions{grid-template-columns:1fr;padding:14px}.sg6m26-sheet{width:100%;min-height:auto;padding:12px;font-size:14px}.sg6m26-options{grid-template-columns:1fr 1fr;margin-left:12px}.sg6m26-ansLine,.sg6m26-box{margin-left:8px;width:96%}}
-
-/* BULLETPROOF A4 PRINT CSS - ONLY QUESTION PAPER PRINTS */
-@media print {
-  @page { size: A4 portrait; margin: 9mm; }
-  html, body {
-    margin: 0 !important;
-    padding: 0 !important;
-    background: #fff !important;
-    width: 100% !important;
-    height: auto !important;
-    overflow: visible !important;
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-  }
-  body > *:not(#sg6m26PrintOnlyHost) {
-    display: none !important;
-    visibility: hidden !important;
-  }
-  #sg6m26PrintOnlyHost {
-    display: block !important;
-    visibility: visible !important;
-    width: 100% !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    background: #fff !important;
-  }
-  #sg6m26PrintOnlyHost .sg6m26-sheet {
-    width: 100% !important;
-    min-height: 274mm !important;
-    margin: 0 !important;
-    padding: 10mm 11mm 16mm !important;
-    box-shadow: none !important;
-    border: 2px solid #000 !important;
-    outline: 1px solid #000 !important;
-    outline-offset: -5px !important;
-    font-size: 14.5px !important;
-    line-height: 1.58 !important;
-  }
-  #sg6m26PrintOnlyHost .sg6m26-keySheet {
-    display: none !important;
-  }
-  #sg6m26PrintOnlyHost .sg6m26-watermark {
-    position: fixed !important;
-    right: 12mm !important;
-    bottom: 7mm !important;
-    font-size: 9.5px !important;
-    color: rgba(0,0,0,.44) !important;
-  }
-}
+@media(max-width:600px){#sg6MarLba26Root .sg6m26-work{padding:16px}#sg6MarLba26Root .sg6m26-actions{grid-template-columns:1fr;padding:14px}#sg6MarLba26Root .sg6m26-sheet{width:100%;min-height:auto;padding:12px;font-size:14px}#sg6MarLba26Root .sg6m26-options{grid-template-columns:1fr 1fr;margin-left:12px}#sg6MarLba26Root .sg6m26-ansLine,#sg6MarLba26Root .sg6m26-box{margin-left:8px;width:96%}}
 </style>
 </head>
 <body>
@@ -153,7 +99,7 @@ body{margin:0;padding:0;background:#f1f5f9;color:#1e293b}
     <span class="sg6m26-tag">📘 LBA 2026-27</span>
     <span class="sg6m26-tag">🎯 10 / 15 / 20 गुण</span>
     <span class="sg6m26-tag">📚 सर्व 22 पाठ व कविता</span>
-    <span class="sg6m26-tag">📄 Clean A4 PDF</span>
+    <span class="sg6m26-tag">📄 QP &amp; Q-Cum-Answer PDF</span>
   </div>
 </header>
 
@@ -225,8 +171,6 @@ body{margin:0;padding:0;background:#f1f5f9;color:#1e293b}
 </section>
 </div>
 </div>
-
-<div id="sg6m26PrintOnlyHost" aria-hidden="true"></div>
 
 <script>
 (function(){
@@ -1046,7 +990,6 @@ var DB={
 };
 
 var lessonWrap=root.querySelector("#sg6m26Lessons"),school=root.querySelector("#sg6m26School"),test=root.querySelector("#sg6m26Test"),marksEl=root.querySelector("#sg6m26Marks"),timeEl=root.querySelector("#sg6m26Time"),statusEl=root.querySelector("#sg6m26Status"),previewArea=root.querySelector("#sg6m26PreviewArea"),paper=root.querySelector("#sg6m26Paper"),btnGen=root.querySelector("#sg6m26Generate"),btnKey=root.querySelector("#sg6m26Key"),btnPrev=root.querySelector("#sg6m26Preview"),btnPrint=root.querySelector("#sg6m26Print"),btnAll=root.querySelector("#sg6m26SelectAll");
-var printHost=document.getElementById("sg6m26PrintOnlyHost");
 var current=null,paperMode="qcas",activeCat="all";
 
 Object.keys(DB).forEach(function(k){
@@ -1091,16 +1034,6 @@ function shuf(a){var x=a.slice(),i,j,t;for(i=x.length-1;i>0;i--){j=Math.floor(Ma
 function checked(){return Array.prototype.slice.call(root.querySelectorAll(".sg6m26-chk:checked")).map(function(x){return x.value;});}
 function msg(t,good){statusEl.className="sg6m26-status "+(good?"sg6m26-ok":"sg6m26-warn");statusEl.textContent=t;}
 function pool(ids,type){var a=[];ids.forEach(function(id){a=a.concat(DB[id][type]||[]);});return shuf(a);}
-
-function syncPrintHost(){
-  if(!current||!printHost) return;
-  printHost.innerHTML="";
-  var clone=paper.cloneNode(true);
-  clone.removeAttribute("id");
-  var ks=clone.querySelector("#sg6m26KeySheet");
-  if(ks){ks.remove();}
-  printHost.appendChild(clone);
-}
 
 function generate(){
   var ids=checked();
@@ -1264,7 +1197,6 @@ function render(){
   h+='<div class="sg6m26-watermark">SmartGuruji</div>';
   key+='</div>';
   paper.innerHTML=h+key;
-  syncPrintHost();
 }
 
 btnGen.addEventListener("click",function(e){e.preventDefault();generate();});
@@ -1287,10 +1219,19 @@ btnPrev.addEventListener("click",function(){
 });
 btnPrint.addEventListener("click",function(){
   if(!current){alert("प्रथम पेपर तयार करा.");return;}
-  syncPrintHost();
-  window.print();
+  var clone=paper.cloneNode(true);
+  var ks=clone.querySelector("#sg6m26KeySheet");
+  if(ks){ks.remove();}
+  var pCss="@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap');@page{size:A4 portrait;margin:9mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}html,body{margin:0;padding:0;background:#fff;color:#000;font-family:'Mukta','Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:14.5px;line-height:1.58}.sg6m26-sheet{width:100%;min-height:270mm;padding:10mm 11mm 16mm;background:#fff;position:relative;border:2px solid #000;outline:1px solid #000;outline-offset:-5px}.sg6m26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:12px}.sg6m26-school{font-size:19.5px;font-weight:800;margin:0}.sg6m26-test{font-size:16px;font-weight:800;margin:2px 0 3px}.sg6m26-lessonInfo{font-size:12.5px;font-weight:700;color:#1e293b;margin:0 0 4px}.sg6m26-modeBadge{display:inline-block;padding:1px 9px;border:1px solid #000;border-radius:4px;font-size:12px;font-weight:800;margin-bottom:4px}.sg6m26-meta{display:flex;justify-content:space-between;gap:8px;margin-top:5px;font-size:13px;font-weight:800;flex-wrap:wrap}.sg6m26-studentRow{display:flex;justify-content:space-between;gap:8px;margin-top:7px;padding-top:6px;border-top:1px dashed #555;font-size:12.5px;font-weight:700;flex-wrap:wrap}.sg6m26-sec{margin-bottom:10px}.sg6m26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;font-weight:800;margin:11px 0 6px;padding-bottom:2px;border-bottom:1px solid #94a3b8}.sg6m26-qmarks{font-size:12.8px;font-weight:800;white-space:nowrap;margin-left:8px}.sg6m26-qblock{margin:6px 0 9px;break-inside:avoid}.sg6m26-q{margin:4px 0 3px 8px;font-weight:700}.sg6m26-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 8px;margin:3px 0 5px 20px;font-size:13.2px;font-weight:600}.sg6m26-ansLine{display:flex;align-items:flex-end;gap:7px;margin:5px 0 10px 20px;font-size:13px;font-weight:700}.sg6m26-line{flex:1;height:22px;border-bottom:1.2px dotted #444}.sg6m26-box{width:94%;height:82px;margin:5px 0 10px 20px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 25px,#e2e8f0 25px,#e2e8f0 26px)}.sg6m26-medbox{height:114px}.sg6m26-longbox{height:146px}.sg6m26-watermark{position:fixed;right:12mm;bottom:7mm;font-size:9.5px;color:rgba(0,0,0,.44);font-style:italic;font-weight:800;letter-spacing:.4px}";
+  var fr=document.createElement("iframe");
+  fr.style.cssText="position:fixed;right:0;bottom:0;width:0;height:0;border:0";
+  document.body.appendChild(fr);
+  var doc=fr.contentWindow.document;
+  doc.open();
+  doc.write('<!DOCTYPE html><html lang="mr"><head><meta charset="UTF-8"><title>इयत्ता 6 वी मराठी LBA प्रश्नपत्रिका - SmartGuruji</title><style>'+pCss+'</style></head><body>'+clone.outerHTML+'</body></html>');
+  doc.close();
+  setTimeout(function(){try{fr.contentWindow.focus();fr.contentWindow.print();}finally{setTimeout(function(){fr.remove();},2000);}},600);
 });
-window.addEventListener("beforeprint",syncPrintHost);
 }
 if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",initSg6Mar26);}
 else{initSg6Mar26();}
